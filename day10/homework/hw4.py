@@ -1,0 +1,7 @@
+#<
+#>
+#==
+#!=
+#=<
+#=>
+#sedarebis operatorebi

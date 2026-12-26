@@ -2,9 +2,9 @@ from turtle import *
 
 #we want to paint a house
 
-#step 1 :  draw a square
+#step 1 :  draw square
 
-width(7)
+
 color("red")
 forward(200)
 left(90)
@@ -42,10 +42,10 @@ left(120)
 forward(200)
 
 forward(5)
-right()
+right(50)
 forward(10)
 pencolor("purple")
-right()
+right(50)
 forward(11)
 
 
